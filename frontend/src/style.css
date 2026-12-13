@@ -1,0 +1,95 @@
+/* frontend/src/style.css */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --color-primary: #F47738;     /* Основной оранжевый */
+  --color-light: #FF9B62;       /* Светлый акцент */
+  --color-bg: #FFF3E8;          /* Фон */
+  --color-text: #28231F;        /* Текст */
+  --color-card: #FFFFFF;        /* Карточки */
+  --color-accent: #899078;      /* Дополнительный зеленоватый */
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* --- БАЗОВЫЕ ЭЛЕМЕНТЫ ФОРМ --- */
+input, textarea, select {
+  width: 100%;
+  padding: 8px 12px; /* Уменьшили длину/высоту ячеек */
+  font-size: 14px;
+  font-family: inherit;
+  background-color: var(--color-card);
+  color: var(--color-text);
+  border: 1px solid rgba(40, 35, 31, 0.15);
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 2px rgba(137, 144, 120, 0.2);
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 4px;
+  color: rgba(40, 35, 31, 0.7);
+}
+
+/* --- КНОПКИ --- */
+button {
+  cursor: pointer;
+  font-family: inherit;
+  font-weight: 500;
+  font-size: 14px;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  transition: all 0.2s ease;
+}
+
+/* --- КАРТОЧКИ И КОНТЕЙНЕРЫ --- */
+.card {
+  background-color: var(--color-card);
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(40, 35, 31, 0.05);
+}
+
+/* --- ФОРМЫ --- */
+.form-group {
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.form-row > * {
+  flex: 1;
+}
